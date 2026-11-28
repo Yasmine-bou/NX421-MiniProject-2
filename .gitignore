@@ -1,0 +1,51 @@
+# Datasets
+data/*
+!data/README.md
+!data/DB1/
+!data/DB8/
+
+data/DB1/*
+!data/DB1/.gitkeep
+
+data/DB8/*
+!data/DB8/.gitkeep
+
+# Data files
+*.mat
+*.zip
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Generated figures and results
+figures/
+outputs/
+results/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Trained models
+*.pkl
+*.joblib
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# System and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
