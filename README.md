@@ -54,10 +54,6 @@ NX421-MiniProject-2/
 │   ├── DB1/
 │   ├── DB8/
 │   └── README.md
-├── drafts/
-│   ├── part1/
-│   ├── part2/
-│   └── part3/
 ├── 01_single_subject_classification.ipynb
 ├── 02_cross_subject_generalization.ipynb
 ├── 03_joint_angle_regression.ipynb
