@@ -157,21 +157,22 @@ Part 2 saves intermediate predictions in `checkpoints/` to avoid repeating compl
 
 | Member | Contribution |
 |---|---|
-| Yasmine Bouattour | Part 2 (cross-subject generalization); revision of Part 1 hyperparameter optimization with Leave-One-Repetition-Out cross-validation |
-| Noah Perruchoud | Part 1 (single-subject classification) |
-| Cyrine Naouar | Part 3 (joint angle regression) |
+| Yasmine Bouattour | Part 2 (cross-subject generalization); revision of Part 1 hyperparameter optimization with Leave-One-Repetition-Out cross-validation; report and slides of Parts 1–2 |
+| Noah Perruchoud | Part 1 (single-subject classification); report revision |
+| Cyrine Naouar | Part 3 (joint angle regression); report and slides of Part 3 |
 | Omar Ben Omar | Revision of the code and the report |
 | Mohamed Yassine Boudriga | Revision of the code and the report |
 
+All members contributed to the video.
+
 ## Use of AI tools
 
-ChatGPT (OpenAI) was used throughout the project to assist with code refining, debugging, statistical analyses, figure preparation and editing of the notebooks and report.
+Claude (Anthropic) and ChatGPT (OpenAI) were used for code development, review and debugging, suggestions on the evaluation design (Leave-One-Repetition-Out cross-validation in Part 1, bootstrap intervals and sensitivity analyses in Parts 2–3), restructuring of the Part 2 notebook, and drafting and language editing of the report.
 
-AI assistance contributed to the implementation and refinement of the ml pipelines and refining discussions.
+These suggestions substantially influenced the Part 1 selection protocol, the additional analyses of Parts 2–3 and the wording of the report. All numbers come from our own execution of the notebooks on the NinaPro data in Neurodesk; we re-ran every notebook, checked that the report matches the outputs and figures, and remain responsible for the final implementation, results and conclusions.
 
-The proposed code was executed on the NinaPro datasets in Neurodesk. The group reviewed the resulting outputs, corrected implementation issues, compared alternative approaches and adapted the interpretations to the observed results.
-
-The group remains responsible for the final implementation, experimental results and conclusions.
+- Anthropic. (2026). *Claude* [Large language model]. https://claude.ai
+- OpenAI. (2026). *ChatGPT* [Large language model]. https://chatgpt.com
 
 ## References
 
